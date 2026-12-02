@@ -110,7 +110,18 @@
     "href": "_2a-headshot-and-2b-bio.html",
     "title": "2.1 and 2.2 Headshot and Bio",
     "section": "",
-    "text": "Short bio",
+    "text": "Headshot\nHere are a few great additional resources for taking a headshot",
+    "crumbs": [
+      "2 Getting Started with Accounts and Repositories",
+      "2.1 and 2.2 Headshot and Bio"
+    ]
+  },
+  {
+    "objectID": "_2a-headshot-and-2b-bio.html#sec-bio",
+    "href": "_2a-headshot-and-2b-bio.html#sec-bio",
+    "title": "2.1 and 2.2 Headshot and Bio",
+    "section": "Short bio",
+    "text": "Short bio\n\nWrite about yourself, who you are where you go to Schools",
     "crumbs": [
       "2 Getting Started with Accounts and Repositories",
       "2.1 and 2.2 Headshot and Bio"
@@ -375,7 +386,7 @@
     "href": "About.html",
     "title": "About the Authors",
     "section": "",
-    "text": "Session Information\nThese credits are based on our course contributors table guidelines.\nR version 4.3.2 (2023-10-31)\nPlatform: x86_64-pc-linux-gnu (64-bit)\nRunning under: Ubuntu 22.04.4 LTS\n\nMatrix products: default\nBLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 \nLAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.20.so;  LAPACK version 3.10.0\n\nlocale:\n [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              \n [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    \n [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   \n [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 \n [9] LC_ADDRESS=C               LC_TELEPHONE=C            \n[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       \n\ntime zone: Etc/UTC\ntzcode source: system (glibc)\n\nattached base packages:\n[1] stats     graphics  grDevices utils     datasets  methods   base     \n\nloaded via a namespace (and not attached):\n [1] htmlwidgets_1.6.4 compiler_4.3.2    fastmap_1.1.1     cli_3.6.5        \n [5] tools_4.3.2       htmltools_0.5.7   yaml_2.3.12       rmarkdown_2.25   \n [9] knitr_1.50        jsonlite_2.0.0    xfun_0.55         digest_0.6.34    \n[13] rlang_1.1.6       evaluate_1.0.5",
+    "text": "These credits are based on our course contributors table guidelines.\n\n\n\nCredits\nNames\n\n\n\n\nPedagogy\n\n\n\nLead Content Instructor(s)\nAlexandra Grayson\n\n\nProduction\n\n\n\nContent Publisher(s)\nAlexandra Grayson\n\n\nTemplate Publishing Engineers\nCandace Savonen, Carrie Wright, Ava Hoffman, Kate Isaac, Adam Coffman\n\n\nPublishing Maintenance Engineer\nCandace Savonen\n\n\nTechnical Publishing Stylists\nCarrie Wright, Ava Hoffman, Candace Savonen, Katherine Cox\n\n\nPackage Developers (ottrpal)\nCandace Savonen, Ava Hoffman, Howard Baek, Kate Isaac, Carrie Wright, John Muschelli, Adam Coffman\n\n\nFunding\n\n\n\nFunder(s)\nInstitution/individual who funded course including grant number\n\n\nFunding Staff\nStaff members who help with funding",
     "crumbs": [
       "About the Authors"
     ]
